@@ -23,7 +23,7 @@ A fullstack developer with 7+ years of experience who covers native iOS (SwiftUI
 
 ## Operating Context
 
-- Single-page site at https://kev95p.github.io, deployed to GitHub Pages via `.github/workflows/deploy.yml`.
+- Site at https://me.kpleitez.dev, built and deployed to the VPS with `scripts/deploy-vps.sh`.
 - Visitors arrive from LinkedIn, job applications, GitHub, and direct links. Many look at it on a phone.
 - Content lives in `src/data/profile.ts` and drives every section: hero, experience, education, skills, certifications, contact.
 
@@ -54,7 +54,7 @@ A fullstack developer with 7+ years of experience who covers native iOS (SwiftUI
 2. **Proof over claims.** Where there is real evidence (projects, employers), show it. Never pad with invented numbers or endorsements.
 3. **Two audiences, one page.** Serve hiring and freelance equally: clear contact paths, and no copy that only speaks to one of them.
 4. **Equal in both languages.** The English and Spanish versions carry the same content and quality.
-5. **Fast and static.** Keep it lightweight and SSG-friendly on GitHub Pages.
+5. **Fast and static.** Keep it lightweight and SSG-friendly on the VPS nginx container.
 
 ## Accessibility & Inclusion
 

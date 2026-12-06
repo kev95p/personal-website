@@ -4,8 +4,8 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-	// Primary domain: canonical URLs, hreflang, Open Graph and the sitemap all point here,
-	// including on the GitHub Pages copy (kev95p.github.io).
+	// Primary domain: canonical URLs, hreflang, Open Graph and the sitemap all point here.
+	// The site is served by the VPS nginx container.
 	site: 'https://me.kpleitez.dev',
 	// One canonical form per URL (static hosts serve directories with a trailing slash).
 	trailingSlash: 'always',

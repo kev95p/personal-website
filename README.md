@@ -1,6 +1,6 @@
 # Kevin Pleitez — Personal Website
 
-Personal portfolio built with [Astro](https://astro.build) 6.0 and TypeScript. Statically generated and deployed to GitHub Pages.
+Personal portfolio built with [Astro](https://astro.build) 6.0 and TypeScript. Statically generated and deployed to the VPS at [me.kpleitez.dev](https://me.kpleitez.dev).
 
 ## Tech Stack
 
@@ -43,14 +43,6 @@ All commands are run from the root of the project, from a terminal:
 
 ## Deployment
 
-The site is configured for static export and deployed to **GitHub Pages** at `https://kev95p.github.io`.
-
-## License
-
-MIT
-
-## Deployment
-
 Production (`https://me.kpleitez.dev`) runs on the VPS (`ovhcloud-vps-1` in `~/.ssh/config`):
 Cloudflare → Traefik → an nginx container defined in `/opt/stacks/website/compose.yaml`.
 Details and recovery notes live in `/opt/website/README.md` on the VPS.
@@ -68,5 +60,8 @@ image if any check fails. The build runs inside Docker, so the VPS and the local
 machine do not need Node or pnpm installed.
 
 The `Dockerfile` pins both base images by digest. `deploy/default.conf` is the
-nginx configuration used in production. Pushes to `main` still publish the
-GitHub Pages copy at `kev95p.github.io`.
+nginx configuration used in production. The VPS is the only deployment target.
+
+## License
+
+MIT

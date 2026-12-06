@@ -4,7 +4,7 @@ import Footer from '../components/Footer.astro';
 import { getProfile } from '../data/profile';
 import { homePath, useTranslations } from '../i18n/ui';
 
-// Served for every missing URL (GitHub Pages and the VPS nginx), so it carries both languages.
+// Served for every missing URL by the VPS nginx container, so it carries both languages.
 const en = useTranslations('en');
 const es = useTranslations('es');
 const profile = getProfile('en');
