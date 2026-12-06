@@ -61,6 +61,12 @@ Deploy the current commit with:
 scripts/deploy-vps.sh
 ```
 
-It builds locally, uploads `dist/`, builds `personal-website:<date>-<sha>` on the VPS,
-switches the Compose service to it, verifies the site, and restores the previous image if
-any check fails. Pushes to `main` still publish the GitHub Pages copy at `kev95p.github.io`.
+It uploads the source context to `~/website-releases/<date>-<sha>/src`, builds a
+multi-stage image (`node` → `nginx`) on the VPS, switches the Compose service to
+`personal-website:<date>-<sha>`, verifies the site, and restores the previous
+image if any check fails. The build runs inside Docker, so the VPS and the local
+machine do not need Node or pnpm installed.
+
+The `Dockerfile` pins both base images by digest. `deploy/default.conf` is the
+nginx configuration used in production. Pushes to `main` still publish the
+GitHub Pages copy at `kev95p.github.io`.
